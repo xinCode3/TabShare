@@ -1,0 +1,11 @@
+johnsmith@gmail.com,gemstone2
+a,a
+b,b
+sam@gmail.com,sixseven
+gene@gmail.com,!321
+svdelos@sailing.com,sail
+dave@gmail.com,1
+cskinner@tildenprep.com,Welcome
+winston@gmail.com,12345
+mcdingus@gmail.com,mcdinguss password
+liam@gmail.com,supersecurepassword123
